@@ -1,1 +1,1 @@
-https://github.com/BNU-CO452/Java-Apps.wiki.git
+Welcome to PR1 WIKI
