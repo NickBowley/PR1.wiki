@@ -10,7 +10,8 @@ There are flies on the screen ready to be eaten
 If the Frog collects a fly the players score increases.
 If the Frog is eaten by a bird, the Frog's life decreases and when the life reaches zero, the player loses the game.
 The Bird will move up and down the screen, moving right to left trying to eat the Frog.
-If the Frog eats 10 flies, the game is won.
+If the Frog eats 10 flies and deposits them in the pond, the game is won.
+
 # Proposed Development
 IDE: Greenfoot
 Programming Language: Java
