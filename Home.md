@@ -1,6 +1,6 @@
 # Frog Game Requirement
 Nick Bowley
-Student 2 (Unknown)
+Piers Watson
 # Description
 In this game the Frog will move around and eat flies. The Frog will need to avoid the Bird which will try to prevent the Frog from winning the game.
 
