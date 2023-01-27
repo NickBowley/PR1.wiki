@@ -21,3 +21,17 @@ Game Engine: Greenfoot
 
 ![image](https://user-images.githubusercontent.com/116365231/208063180-3e155b6c-83a0-43e0-8f10-4c8c6214eccf.png)
 
+## Actual Game Start
+
+![Actual Game Start](https://user-images.githubusercontent.com/116365231/215047338-1bd5a5e0-6a85-4f1a-9411-5060dd51bf3f.png)
+
+
+## Game End
+
+![Game Over](https://user-images.githubusercontent.com/116365231/215047599-22ad26c4-cbca-433e-ac8a-d7ee90741a41.png)
+
+
+
+
+
+
