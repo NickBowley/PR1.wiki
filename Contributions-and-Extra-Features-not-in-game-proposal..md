@@ -5,8 +5,11 @@ Piers Watson
 In this game the Frog will move around and eat flies. The Frog will need to avoid the Bird which will try to prevent the Frog from winning the game.
 
 # Team Contributions
-Nick - Game Proposal, goTo() method, checkCollision() method, checkPlayerCollision() method, updateImage() method, gameOver screen, randomThing() method.
-Piers - Fine Tuning of all methods to make them operate and function better. Correction of incorrect code and variables. Animations of the actors, artwork, movement of actors. The general "nitty gritty" brains of the operation.
+### Nick Bowley 
+
+Game Proposal, goTo() method, checkCollision() method, checkPlayerCollision() method, updateImage() method, gameOver screen, randomThing() method.
+### Piers Watson
+Fine Tuning of all methods to make them operate and function better. Correction of incorrect code and variables. Animations of the actors, artwork, movement of actors. The general "nitty gritty" brains of the operation.
 
 # Extra Features not in the game proposal
 
