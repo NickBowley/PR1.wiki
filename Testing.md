@@ -13,4 +13,9 @@ The spawner class was a good idea, but ultimately not required. It was eventuall
 
 https://user-images.githubusercontent.com/116365231/215057739-9de6b5be-d9ef-4e2e-b966-6b03ca1233fb.mp4
 
-This was a test of the game, before the enemy removed anything. You'll notice the game has changed a lot since then.
+This was a test of the game, before the movement of the enemy was changed and animations/artwork was added in. After seeing this, we realised that the movement had to change as did the speed.
+
+
+https://user-images.githubusercontent.com/116365231/215058321-5d0186a5-70e2-4e6d-8427-9a8c9e3b8f82.mp4
+
+An early test of the game. There was a method in place to remove the from but it didn't work. Back to the drawing board with this one, but this test gave us more ideas of what we should actually do with the movement of the enemy, the frog and the flies. This was also where the firefly idea came from.
