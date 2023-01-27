@@ -2,5 +2,10 @@
 
 ![Class not required](https://user-images.githubusercontent.com/116365231/215055552-680e614c-8644-43f6-86b7-6bd69d6f099e.png)
 
-### This was a spawning class that wasn't required and was eventually moved into the randomThing() method in MyWorld.
+### This class was deleted due to not being required in the end - it was eventually included in another Class.
 
+
+
+![Spawn](https://user-images.githubusercontent.com/116365231/215056248-ed2006e6-5f6c-4907-a629-72c94dc5aeef.png)
+
+The spawner class was a good idea, but ultimately not required. It was eventually moved into the randomThing() method in MyWorld.
