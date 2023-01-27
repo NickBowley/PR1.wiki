@@ -1,4 +1,4 @@
-# Frog Game Requirement
+# Contributors 
 Nick Bowley
 Piers Watson
 # Description
@@ -12,10 +12,7 @@ Piers - Fine Tuning of all methods to make them operate and function better. Cor
 
 Actors have changed. Frog remains but the enemy is an animated Lizard, the frog is animated and the fireflies which add extra points are also extra. 
 
-# Proposed Development
-IDE: Greenfoot
-Programming Language: Java
-Game Engine: Greenfoot
+
 
 ## Proposed Game Start
 
